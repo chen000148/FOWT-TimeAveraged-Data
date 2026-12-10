@@ -26,4 +26,4 @@ Each `.csv` file contains the extracted time-averaged velocity and turbulence st
 *   `UMean:0`, `UMean:1`, `UMean:2`: Time-averaged velocity components (m/s).
 
 ## 4. Usage
-These datasets can be used to reproduce the wake recovery profiles, added turbulence intensity, and hysteresis loop analyses presented in the manuscript. They can be visualized or post-processed using standard tools (e.g., Python, MATLAB, or ParaView).
+These datasets can be used to reproduce the wake recovery profiles presented in the manuscript. They can be visualized or post-processed using standard tools (e.g., Python, MATLAB, or ParaView).
